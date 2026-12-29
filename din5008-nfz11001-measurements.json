@@ -1,0 +1,35 @@
+{
+  "DIN_5008_Form_B": {
+    "paper": "ISO A4 (210x297 mm)",
+    "margin_left_mm": 25.0,
+    "margin_right_mm": 20.0,
+    "address_field_top_mm": 45.0,
+    "address_field_width_mm": 85.0,
+    "address_field_height_mm": 45.0,
+    "fold_mark_1_mm": 105.0,
+    "fold_mark_2_mm": 210.0,
+    "punch_mark_iso838_mm": 148.5,
+    "envelope": "DIN Lang DL (110x220 mm, left window)"
+  },
+  "DIN_5008_Form_A": {
+    "paper": "ISO A4 (210x297 mm)",
+    "margin_left_mm": 25.0,
+    "margin_right_mm": 20.0,
+    "address_field_top_mm": 27.0,
+    "address_field_width_mm": 85.0,
+    "address_field_height_mm": 45.0,
+    "fold_mark_1_mm": 87.0,
+    "fold_mark_2_mm": 192.0,
+    "punch_mark_iso838_mm": 148.5,
+    "envelope": "DIN Lang DL (110x220 mm, left window)"
+  },
+  "AFNOR_NF_Z11_001": {
+    "paper": "ISO A4 (210x297 mm)",
+    "margin_left_mm": 20.0,
+    "margin_right_mm": 20.0,
+    "address_window_from_left_mm": 110.0,
+    "address_window_top_mm": 45.0,
+    "address_window_height_mm": 40.0,
+    "envelope": "DL (110x220 mm, French right window / LRAR)"
+  }
+}
